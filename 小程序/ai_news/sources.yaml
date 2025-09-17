@@ -1,0 +1,29 @@
+- name: OpenAI Blog
+  url: https://openai.com/blog/rss.xml
+- name: Google AI Blog
+  url: https://ai.googleblog.com/feeds/posts/default?alt=rss
+- name: DeepMind
+  url: https://deepmind.com/blog/feed/basic/
+- name: Meta AI
+  url: https://ai.facebook.com/blog/rss/
+- name: Anthropic
+  url: https://www.anthropic.com/news.xml
+- name: Hugging Face Blog
+  url: https://huggingface.co/blog/rss.xml
+- name: arXiv cs.AI
+  url: https://export.arxiv.org/rss/cs.AI
+- name: arXiv LG (Machine Learning)
+  url: https://export.arxiv.org/rss/cs.LG
+# 中文资讯源（新增）
+- name: 机器之心
+  url: https://www.jiqizhixin.com/rss
+- name: 量子位
+  url: https://www.qbitai.com/feed
+- name: InfoQ 中文
+  url: https://www.infoq.cn/feed
+- name: 开源中国新闻
+  url: https://www.oschina.net/news/rss
+- name: IT之家科技
+  url: https://www.ithome.com/rss/
+- name: Solidot 奇客资讯
+  url: https://www.solidot.org/index.rss
